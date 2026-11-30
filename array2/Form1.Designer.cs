@@ -161,6 +161,7 @@
             this.btn_n1.TabIndex = 25;
             this.btn_n1.Text = "cerca";
             this.btn_n1.UseVisualStyleBackColor = true;
+            this.btn_n1.Click += new System.EventHandler(this.btn_n1_Click);
             // 
             // btn_n2
             // 
