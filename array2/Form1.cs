@@ -66,5 +66,28 @@ namespace array2
             }
 
         }
+
+        private void btn_n3_Click(object sender, EventArgs e)
+        {
+            private void btn_rossi_Click(object sender, EventArgs e)
+        {
+            string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+            // Svuota la label prima di iniziare il ciclo
+            lbl_rossi.Text = "";
+
+            for (int i = 0; i < saldoConto.Length; i++)
+            {
+                // Controlla se il saldo è negativo (in rosso)
+                if (saldoConto[i] < 0)
+                {
+                    // Aggiunge il nome e va a capo (\n)
+                    lbl_rossi.Text += nomeCognome[i] + "\n";
+                }
+            }
+        }
+
+    }
     }
 }

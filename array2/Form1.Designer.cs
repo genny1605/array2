@@ -44,6 +44,7 @@
             this.lbl_n7 = new System.Windows.Forms.Label();
             this.lbl_n8 = new System.Windows.Forms.Label();
             this.lbl_n9 = new System.Windows.Forms.Label();
+            this.btn_n3 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // listBox3
@@ -209,12 +210,23 @@
             this.lbl_n9.TabIndex = 30;
             this.lbl_n9.Text = "numero conto:";
             // 
+            // btn_n3
+            // 
+            this.btn_n3.Location = new System.Drawing.Point(371, 172);
+            this.btn_n3.Name = "btn_n3";
+            this.btn_n3.Size = new System.Drawing.Size(117, 23);
+            this.btn_n3.TabIndex = 31;
+            this.btn_n3.Text = "nomi conto in rosso";
+            this.btn_n3.UseVisualStyleBackColor = true;
+            this.btn_n3.Click += new System.EventHandler(this.btn_n3_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(680, 435);
+            this.Controls.Add(this.btn_n3);
             this.Controls.Add(this.lbl_n9);
             this.Controls.Add(this.lbl_n8);
             this.Controls.Add(this.lbl_n7);
@@ -255,6 +267,7 @@
         private System.Windows.Forms.Label lbl_n7;
         private System.Windows.Forms.Label lbl_n8;
         private System.Windows.Forms.Label lbl_n9;
+        private System.Windows.Forms.Button btn_n3;
     }
 }
 
