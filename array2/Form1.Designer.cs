@@ -50,6 +50,8 @@
             this.lbl_n11 = new System.Windows.Forms.Label();
             this.btn_n5 = new System.Windows.Forms.Button();
             this.lbl_n12 = new System.Windows.Forms.Label();
+            this.btn_n6 = new System.Windows.Forms.Button();
+            this.lbl_n13 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // listBox3
@@ -153,7 +155,7 @@
             // lbl_n5
             // 
             this.lbl_n5.AutoSize = true;
-            this.lbl_n5.Location = new System.Drawing.Point(9, 279);
+            this.lbl_n5.Location = new System.Drawing.Point(9, 289);
             this.lbl_n5.Name = "lbl_n5";
             this.lbl_n5.Size = new System.Drawing.Size(136, 13);
             this.lbl_n5.TabIndex = 24;
@@ -171,7 +173,7 @@
             // 
             // btn_n2
             // 
-            this.btn_n2.Location = new System.Drawing.Point(174, 279);
+            this.btn_n2.Location = new System.Drawing.Point(172, 289);
             this.btn_n2.Name = "btn_n2";
             this.btn_n2.Size = new System.Drawing.Size(75, 23);
             this.btn_n2.TabIndex = 26;
@@ -228,7 +230,7 @@
             // lbl_n10
             // 
             this.lbl_n10.AutoSize = true;
-            this.lbl_n10.Location = new System.Drawing.Point(371, 202);
+            this.lbl_n10.Location = new System.Drawing.Point(503, 177);
             this.lbl_n10.Name = "lbl_n10";
             this.lbl_n10.Size = new System.Drawing.Size(80, 13);
             this.lbl_n10.TabIndex = 32;
@@ -247,7 +249,7 @@
             // lbl_n11
             // 
             this.lbl_n11.AutoSize = true;
-            this.lbl_n11.Location = new System.Drawing.Point(380, 267);
+            this.lbl_n11.Location = new System.Drawing.Point(494, 234);
             this.lbl_n11.Name = "lbl_n11";
             this.lbl_n11.Size = new System.Drawing.Size(89, 13);
             this.lbl_n11.TabIndex = 34;
@@ -255,7 +257,7 @@
             // 
             // btn_n5
             // 
-            this.btn_n5.Location = new System.Drawing.Point(374, 299);
+            this.btn_n5.Location = new System.Drawing.Point(371, 279);
             this.btn_n5.Name = "btn_n5";
             this.btn_n5.Size = new System.Drawing.Size(97, 23);
             this.btn_n5.TabIndex = 35;
@@ -266,18 +268,39 @@
             // lbl_n12
             // 
             this.lbl_n12.AutoSize = true;
-            this.lbl_n12.Location = new System.Drawing.Point(383, 329);
+            this.lbl_n12.Location = new System.Drawing.Point(494, 284);
             this.lbl_n12.Name = "lbl_n12";
             this.lbl_n12.Size = new System.Drawing.Size(35, 13);
             this.lbl_n12.TabIndex = 36;
             this.lbl_n12.Text = "media";
+            // 
+            // btn_n6
+            // 
+            this.btn_n6.Location = new System.Drawing.Point(363, 328);
+            this.btn_n6.Name = "btn_n6";
+            this.btn_n6.Size = new System.Drawing.Size(105, 23);
+            this.btn_n6.TabIndex = 37;
+            this.btn_n6.Text = "saldo crescente";
+            this.btn_n6.UseVisualStyleBackColor = true;
+            this.btn_n6.Click += new System.EventHandler(this.btn_n6_Click);
+            // 
+            // lbl_n13
+            // 
+            this.lbl_n13.AutoSize = true;
+            this.lbl_n13.Location = new System.Drawing.Point(494, 333);
+            this.lbl_n13.Name = "lbl_n13";
+            this.lbl_n13.Size = new System.Drawing.Size(82, 13);
+            this.lbl_n13.TabIndex = 38;
+            this.lbl_n13.Text = "saldo crescente";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.ClientSize = new System.Drawing.Size(680, 435);
+            this.ClientSize = new System.Drawing.Size(858, 435);
+            this.Controls.Add(this.lbl_n13);
+            this.Controls.Add(this.btn_n6);
             this.Controls.Add(this.lbl_n12);
             this.Controls.Add(this.btn_n5);
             this.Controls.Add(this.lbl_n11);
@@ -330,6 +353,8 @@
         private System.Windows.Forms.Label lbl_n11;
         private System.Windows.Forms.Button btn_n5;
         private System.Windows.Forms.Label lbl_n12;
+        private System.Windows.Forms.Button btn_n6;
+        private System.Windows.Forms.Label lbl_n13;
     }
 }
 

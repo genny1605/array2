@@ -116,6 +116,37 @@ namespace array2
             mediaSaldi=(float)tot/saldoConto.Length;
             lbl_n12.Text=mediaSaldi.ToString();
         }
+
+        private void btn_n6_Click(object sender, EventArgs e)
+        {
+            double[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            string[] numeroConto = { "11264, 99780, 00342, 03419, 34562, 09887, 02341" };
+            string[]nomCopia=(string[])nomeCognome.Clone();
+            double[] saldiCopia=(double[])saldoConto.Clone();
+            for(int i=0;i< saldiCopia.Length; i++)
+            {
+                for(int j = i + 1; j < saldiCopia.Length;j++)
+                {
+                    if (saldiCopia[i] > saldiCopia[j])
+                    {
+                        double tempoSaldo=saldiCopia[i];
+                        saldiCopia[i]=saldiCopia[j];
+                        saldiCopia[j]=tempoSaldo;
+
+                        string tempCognome = nomCopia[i];
+                       nomCopia[i] = nomCopia[j];
+                        nomCopia[j] = tempCognome;
+                    }
+                }
+            }lbl_n13.Text = "";
+            for (int i = 0; i < nomCopia.Length; i++)
+            {
+                lbl_n13.Text += nomCopia[i].ToString()+"\n";
+            }
+
+
+        }
     }
 }
 
