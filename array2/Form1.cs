@@ -19,8 +19,8 @@ namespace array2
         }
         string[] nomeCognome = new string[] { "rossi mario", "bianchi luigi", "belli giulia", "dotti fabio", "merli gianna", "zeri giulio", "botti maria" };
         int[] numeroConto = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
-        int[] saldoConto = new int [] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-       
+        int[] saldoConto = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
 
         private void btn_n2_Click(object sender, EventArgs e)
         {
@@ -30,13 +30,13 @@ namespace array2
             {
                 if (numeroConto[i] == numeroCercato)
                 {
-                    lbl_n9.Text =  saldoConto[i].ToString();
+                    lbl_n9.Text = saldoConto[i].ToString();
                     lbl_n8.Text = nomeCognome[i];
-                    
-                    trovato= true;
+
+                    trovato = true;
                 }
             }
-            if(trovato==false)
+            if (trovato == false)
             {
                 lbl_n9.Text = " mumero di conto non esisste";
             }
@@ -44,22 +44,22 @@ namespace array2
 
         private void btn_n1_Click(object sender, EventArgs e)
         {
-            int[] saldoConto= { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
             string[] nomeCognome = { "rossi mario", "bianchi luigi", "belli giulia", "dotti fabio", "merli gianna", "zeri giulio", "botti maria" };
             string[] numeroconto = { "11264, 99780, 00342, 03419, 34562, 09887, 02341" };
-            string numCercato= txt_n1.Text;
+            string numCercato = txt_n1.Text;
             bool trovato = false;
-            for(int i=0; i< nomeCognome.Length; i++)
+            for (int i = 0; i < nomeCognome.Length; i++)
             {
                 if (nomeCognome[i].Equals(numCercato, StringComparison.OrdinalIgnoreCase))
                 {
                     lbl_n6.Text = "numero conto" + numeroConto[i];
 
-                    lbl_n7.Text = "saldo"+saldoConto[i].ToString();
+                    lbl_n7.Text = "saldo" + saldoConto[i].ToString();
                     trovato = true;
                 }
             }
-            if(trovato==false)
+            if (trovato == false)
             {
                 lbl_n6.Text = " cliente non esistente";
                 lbl_n7.Text = "";
@@ -69,13 +69,11 @@ namespace array2
 
         private void btn_n3_Click(object sender, EventArgs e)
         {
-            private void btn_rossi_Click(object sender, EventArgs e)
-        {
             string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
             int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
 
             // Svuota la label prima di iniziare il ciclo
-            lbl_rossi.Text = "";
+            lbl_n10.Text = "";
 
             for (int i = 0; i < saldoConto.Length; i++)
             {
@@ -83,11 +81,42 @@ namespace array2
                 if (saldoConto[i] < 0)
                 {
                     // Aggiunge il nome e va a capo (\n)
-                    lbl_rossi.Text += nomeCognome[i] + "\n";
+                    lbl_n10.Text += nomeCognome[i] + "\n";
                 }
             }
         }
 
-    }
+        private void btn_n4_Click(object sender, EventArgs e)
+        {
+            string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            
+            int max= saldoConto[0];
+            int indicemax = 0;
+            for (int i = 0;i < saldoConto.Length;i++)
+            {
+                if (saldoConto[i]>max )
+                {
+                    max=saldoConto[i];
+                    indicemax = i;
+                }
+            }lbl_n11.Text = nomeCognome[indicemax].ToString();
+        }
+
+        private void btn_n5_Click(object sender, EventArgs e)
+        {
+            int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            int tot = 0;
+            float mediaSaldi;
+            string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            for(int i=0; i< saldoConto.Length;i++)
+            {
+                tot += saldoConto[i];
+            }
+            mediaSaldi=(float)tot/saldoConto.Length;
+            lbl_n12.Text=mediaSaldi.ToString();
+        }
     }
 }
+
+

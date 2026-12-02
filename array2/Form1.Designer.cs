@@ -45,6 +45,11 @@
             this.lbl_n8 = new System.Windows.Forms.Label();
             this.lbl_n9 = new System.Windows.Forms.Label();
             this.btn_n3 = new System.Windows.Forms.Button();
+            this.lbl_n10 = new System.Windows.Forms.Label();
+            this.btn_n4 = new System.Windows.Forms.Button();
+            this.lbl_n11 = new System.Windows.Forms.Label();
+            this.btn_n5 = new System.Windows.Forms.Button();
+            this.lbl_n12 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // listBox3
@@ -220,12 +225,64 @@
             this.btn_n3.UseVisualStyleBackColor = true;
             this.btn_n3.Click += new System.EventHandler(this.btn_n3_Click);
             // 
+            // lbl_n10
+            // 
+            this.lbl_n10.AutoSize = true;
+            this.lbl_n10.Location = new System.Drawing.Point(371, 202);
+            this.lbl_n10.Name = "lbl_n10";
+            this.lbl_n10.Size = new System.Drawing.Size(80, 13);
+            this.lbl_n10.TabIndex = 32;
+            this.lbl_n10.Text = "nome cognome";
+            // 
+            // btn_n4
+            // 
+            this.btn_n4.Location = new System.Drawing.Point(374, 229);
+            this.btn_n4.Name = "btn_n4";
+            this.btn_n4.Size = new System.Drawing.Size(97, 23);
+            this.btn_n4.TabIndex = 33;
+            this.btn_n4.Text = "saldo massimo";
+            this.btn_n4.UseVisualStyleBackColor = true;
+            this.btn_n4.Click += new System.EventHandler(this.btn_n4_Click);
+            // 
+            // lbl_n11
+            // 
+            this.lbl_n11.AutoSize = true;
+            this.lbl_n11.Location = new System.Drawing.Point(380, 267);
+            this.lbl_n11.Name = "lbl_n11";
+            this.lbl_n11.Size = new System.Drawing.Size(89, 13);
+            this.lbl_n11.TabIndex = 34;
+            this.lbl_n11.Text = "nome e cognome";
+            // 
+            // btn_n5
+            // 
+            this.btn_n5.Location = new System.Drawing.Point(374, 299);
+            this.btn_n5.Name = "btn_n5";
+            this.btn_n5.Size = new System.Drawing.Size(97, 23);
+            this.btn_n5.TabIndex = 35;
+            this.btn_n5.Text = "media dei saldi";
+            this.btn_n5.UseVisualStyleBackColor = true;
+            this.btn_n5.Click += new System.EventHandler(this.btn_n5_Click);
+            // 
+            // lbl_n12
+            // 
+            this.lbl_n12.AutoSize = true;
+            this.lbl_n12.Location = new System.Drawing.Point(383, 329);
+            this.lbl_n12.Name = "lbl_n12";
+            this.lbl_n12.Size = new System.Drawing.Size(35, 13);
+            this.lbl_n12.TabIndex = 36;
+            this.lbl_n12.Text = "media";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(680, 435);
+            this.Controls.Add(this.lbl_n12);
+            this.Controls.Add(this.btn_n5);
+            this.Controls.Add(this.lbl_n11);
+            this.Controls.Add(this.btn_n4);
+            this.Controls.Add(this.lbl_n10);
             this.Controls.Add(this.btn_n3);
             this.Controls.Add(this.lbl_n9);
             this.Controls.Add(this.lbl_n8);
@@ -268,6 +325,11 @@
         private System.Windows.Forms.Label lbl_n8;
         private System.Windows.Forms.Label lbl_n9;
         private System.Windows.Forms.Button btn_n3;
+        private System.Windows.Forms.Label lbl_n10;
+        private System.Windows.Forms.Button btn_n4;
+        private System.Windows.Forms.Label lbl_n11;
+        private System.Windows.Forms.Button btn_n5;
+        private System.Windows.Forms.Label lbl_n12;
     }
 }
 
