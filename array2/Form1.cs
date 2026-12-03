@@ -24,6 +24,7 @@ namespace array2
 
         private void btn_n2_Click(object sender, EventArgs e)
         {
+
             int numeroCercato = int.Parse(txt_n2.Text);
             bool trovato = false;
             for (int i = 0; i < numeroConto.Length; i++)
@@ -39,6 +40,7 @@ namespace array2
             if (trovato == false)
             {
                 lbl_n9.Text = " mumero di conto non esisste";
+                lbl_n8.Text = "";
             }
         }
 
@@ -146,6 +148,16 @@ namespace array2
             }
 
 
+        }
+
+        private void btn_liste_Click(object sender, EventArgs e)
+        {
+            for (int i = 0; i < 7; i++)
+            {
+                listBox1.Items.Add(nomeCognome[i]);
+                listBox2.Items.Add(numeroConto[i]);
+                listBox3.Items.Add(saldoConto[i]);
+            }
         }
     }
 }

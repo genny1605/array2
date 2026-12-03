@@ -52,19 +52,12 @@
             this.lbl_n12 = new System.Windows.Forms.Label();
             this.btn_n6 = new System.Windows.Forms.Button();
             this.lbl_n13 = new System.Windows.Forms.Label();
+            this.btn_liste = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // listBox3
             // 
             this.listBox3.FormattingEnabled = true;
-            this.listBox3.Items.AddRange(new object[] {
-            "11534",
-            "-2345",
-            "3451",
-            "127",
-            "45673",
-            "-13",
-            "3452"});
             this.listBox3.Location = new System.Drawing.Point(395, 50);
             this.listBox3.Name = "listBox3";
             this.listBox3.Size = new System.Drawing.Size(120, 95);
@@ -73,15 +66,7 @@
             // listBox2
             // 
             this.listBox2.FormattingEnabled = true;
-            this.listBox2.Items.AddRange(new object[] {
-            "11264",
-            "99780",
-            "00342",
-            "03419",
-            "34562",
-            "09887",
-            "02341"});
-            this.listBox2.Location = new System.Drawing.Point(200, 52);
+            this.listBox2.Location = new System.Drawing.Point(200, 50);
             this.listBox2.Name = "listBox2";
             this.listBox2.Size = new System.Drawing.Size(120, 95);
             this.listBox2.TabIndex = 16;
@@ -89,15 +74,7 @@
             // listBox1
             // 
             this.listBox1.FormattingEnabled = true;
-            this.listBox1.Items.AddRange(new object[] {
-            "Rossi Mario",
-            "Bianchi Luigi",
-            "Belli Giulia",
-            "Dotti Fabio",
-            "Merli Gianna",
-            "Zeri Giulio",
-            "Botti Maria"});
-            this.listBox1.Location = new System.Drawing.Point(30, 52);
+            this.listBox1.Location = new System.Drawing.Point(25, 50);
             this.listBox1.Name = "listBox1";
             this.listBox1.Size = new System.Drawing.Size(120, 95);
             this.listBox1.TabIndex = 15;
@@ -163,21 +140,23 @@
             // 
             // btn_n1
             // 
-            this.btn_n1.Location = new System.Drawing.Point(211, 177);
+            this.btn_n1.Font = new System.Drawing.Font("Adobe Devanagari", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_n1.Location = new System.Drawing.Point(211, 172);
             this.btn_n1.Name = "btn_n1";
-            this.btn_n1.Size = new System.Drawing.Size(75, 23);
+            this.btn_n1.Size = new System.Drawing.Size(75, 34);
             this.btn_n1.TabIndex = 25;
-            this.btn_n1.Text = "cerca";
+            this.btn_n1.Text = "CERCA";
             this.btn_n1.UseVisualStyleBackColor = true;
             this.btn_n1.Click += new System.EventHandler(this.btn_n1_Click);
             // 
             // btn_n2
             // 
+            this.btn_n2.Font = new System.Drawing.Font("Adobe Arabic", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_n2.Location = new System.Drawing.Point(172, 289);
             this.btn_n2.Name = "btn_n2";
-            this.btn_n2.Size = new System.Drawing.Size(75, 23);
+            this.btn_n2.Size = new System.Drawing.Size(75, 42);
             this.btn_n2.TabIndex = 26;
-            this.btn_n2.Text = "cerca";
+            this.btn_n2.Text = "CERCA";
             this.btn_n2.UseVisualStyleBackColor = true;
             this.btn_n2.Click += new System.EventHandler(this.btn_n2_Click);
             // 
@@ -186,27 +165,27 @@
             this.lbl_n6.AutoSize = true;
             this.lbl_n6.Location = new System.Drawing.Point(17, 229);
             this.lbl_n6.Name = "lbl_n6";
-            this.lbl_n6.Size = new System.Drawing.Size(89, 13);
+            this.lbl_n6.Size = new System.Drawing.Size(92, 13);
             this.lbl_n6.TabIndex = 27;
-            this.lbl_n6.Text = "nome e cognome";
+            this.lbl_n6.Text = "nome e cognome:";
             // 
             // lbl_n7
             // 
             this.lbl_n7.AutoSize = true;
             this.lbl_n7.Location = new System.Drawing.Point(17, 254);
             this.lbl_n7.Name = "lbl_n7";
-            this.lbl_n7.Size = new System.Drawing.Size(72, 13);
+            this.lbl_n7.Size = new System.Drawing.Size(75, 13);
             this.lbl_n7.TabIndex = 28;
-            this.lbl_n7.Text = "numero conto";
+            this.lbl_n7.Text = "numero conto:";
             // 
             // lbl_n8
             // 
             this.lbl_n8.AutoSize = true;
             this.lbl_n8.Location = new System.Drawing.Point(17, 349);
             this.lbl_n8.Name = "lbl_n8";
-            this.lbl_n8.Size = new System.Drawing.Size(89, 13);
+            this.lbl_n8.Size = new System.Drawing.Size(92, 13);
             this.lbl_n8.TabIndex = 29;
-            this.lbl_n8.Text = "nome e cognome";
+            this.lbl_n8.Text = "nome e cognome:";
             // 
             // lbl_n9
             // 
@@ -219,7 +198,7 @@
             // 
             // btn_n3
             // 
-            this.btn_n3.Location = new System.Drawing.Point(371, 172);
+            this.btn_n3.Location = new System.Drawing.Point(363, 172);
             this.btn_n3.Name = "btn_n3";
             this.btn_n3.Size = new System.Drawing.Size(117, 23);
             this.btn_n3.TabIndex = 31;
@@ -232,13 +211,13 @@
             this.lbl_n10.AutoSize = true;
             this.lbl_n10.Location = new System.Drawing.Point(503, 177);
             this.lbl_n10.Name = "lbl_n10";
-            this.lbl_n10.Size = new System.Drawing.Size(80, 13);
+            this.lbl_n10.Size = new System.Drawing.Size(83, 13);
             this.lbl_n10.TabIndex = 32;
-            this.lbl_n10.Text = "nome cognome";
+            this.lbl_n10.Text = "nome cognome:";
             // 
             // btn_n4
             // 
-            this.btn_n4.Location = new System.Drawing.Point(374, 229);
+            this.btn_n4.Location = new System.Drawing.Point(363, 219);
             this.btn_n4.Name = "btn_n4";
             this.btn_n4.Size = new System.Drawing.Size(97, 23);
             this.btn_n4.TabIndex = 33;
@@ -249,15 +228,15 @@
             // lbl_n11
             // 
             this.lbl_n11.AutoSize = true;
-            this.lbl_n11.Location = new System.Drawing.Point(494, 234);
+            this.lbl_n11.Location = new System.Drawing.Point(487, 229);
             this.lbl_n11.Name = "lbl_n11";
-            this.lbl_n11.Size = new System.Drawing.Size(89, 13);
+            this.lbl_n11.Size = new System.Drawing.Size(92, 13);
             this.lbl_n11.TabIndex = 34;
-            this.lbl_n11.Text = "nome e cognome";
+            this.lbl_n11.Text = "nome e cognome:";
             // 
             // btn_n5
             // 
-            this.btn_n5.Location = new System.Drawing.Point(371, 279);
+            this.btn_n5.Location = new System.Drawing.Point(363, 279);
             this.btn_n5.Name = "btn_n5";
             this.btn_n5.Size = new System.Drawing.Size(97, 23);
             this.btn_n5.TabIndex = 35;
@@ -268,11 +247,11 @@
             // lbl_n12
             // 
             this.lbl_n12.AutoSize = true;
-            this.lbl_n12.Location = new System.Drawing.Point(494, 284);
+            this.lbl_n12.Location = new System.Drawing.Point(494, 279);
             this.lbl_n12.Name = "lbl_n12";
-            this.lbl_n12.Size = new System.Drawing.Size(35, 13);
+            this.lbl_n12.Size = new System.Drawing.Size(38, 13);
             this.lbl_n12.TabIndex = 36;
-            this.lbl_n12.Text = "media";
+            this.lbl_n12.Text = "media:";
             // 
             // btn_n6
             // 
@@ -289,9 +268,19 @@
             this.lbl_n13.AutoSize = true;
             this.lbl_n13.Location = new System.Drawing.Point(494, 333);
             this.lbl_n13.Name = "lbl_n13";
-            this.lbl_n13.Size = new System.Drawing.Size(82, 13);
+            this.lbl_n13.Size = new System.Drawing.Size(85, 13);
             this.lbl_n13.TabIndex = 38;
-            this.lbl_n13.Text = "saldo crescente";
+            this.lbl_n13.Text = "saldo crescente:";
+            // 
+            // btn_liste
+            // 
+            this.btn_liste.Location = new System.Drawing.Point(592, 77);
+            this.btn_liste.Name = "btn_liste";
+            this.btn_liste.Size = new System.Drawing.Size(75, 23);
+            this.btn_liste.TabIndex = 39;
+            this.btn_liste.Text = "mostra liste";
+            this.btn_liste.UseVisualStyleBackColor = true;
+            this.btn_liste.Click += new System.EventHandler(this.btn_liste_Click);
             // 
             // Form1
             // 
@@ -299,6 +288,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(858, 435);
+            this.Controls.Add(this.btn_liste);
             this.Controls.Add(this.lbl_n13);
             this.Controls.Add(this.btn_n6);
             this.Controls.Add(this.lbl_n12);
@@ -355,6 +345,7 @@
         private System.Windows.Forms.Label lbl_n12;
         private System.Windows.Forms.Button btn_n6;
         private System.Windows.Forms.Label lbl_n13;
+        private System.Windows.Forms.Button btn_liste;
     }
 }
 
