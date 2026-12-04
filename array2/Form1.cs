@@ -17,9 +17,35 @@ namespace array2
         {
             InitializeComponent();
         }
-        string[] nomeCognome = new string[] { "rossi mario", "bianchi luigi", "belli giulia", "dotti fabio", "merli gianna", "zeri giulio", "botti maria" };
-        int[] numeroConto = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
-        int[] saldoConto = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+        public struct ContoBancario
+        {
+            public string nomeCognome;
+            public int numeroConto;
+            public int saldoConto;
+
+            
+            public ContoBancario(string nomeCognome, int numeroConto, int saldoConto)
+            {
+                nomeCognome = nomeCognome;
+               numeroConto = numeroConto;
+                saldoConto = saldoConto;
+            }
+        }
+
+        
+        ContoBancario[] clienti = new ContoBancario[]
+        {
+            new ContoBancario("ROSSI MARIO", 11264, 11534),
+            new ContoBancario("BIANCHI LUIGI", 99780, -2345),
+            new ContoBancario("BELLI GIULIA", 00342, 3451),
+            new ContoBancario("DOTTI FABIO", 03419, 127),
+            new ContoBancario("MERLI GIANNA", 34562, 45673),
+            new ContoBancario("ZERI GIULIO", 09887, -13),
+            new ContoBancario("BOTTI MARIA", 02341, 3452)
+        };
+
+
+       
 
 
         private void btn_n2_Click(object sender, EventArgs e)
@@ -48,7 +74,7 @@ namespace array2
         {
             int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
             string[] nomeCognome = { "rossi mario", "bianchi luigi", "belli giulia", "dotti fabio", "merli gianna", "zeri giulio", "botti maria" };
-            string[] numeroconto = { "11264, 99780, 00342, 03419, 34562, 09887, 02341" };
+            int[] numeroconto = { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
             string numCercato = txt_n1.Text;
             bool trovato = false;
             for (int i = 0; i < nomeCognome.Length; i++)
@@ -74,15 +100,15 @@ namespace array2
             string[] nomeCognome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
             int[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
 
-            // Svuota la label prima di iniziare il ciclo
+            
             lbl_n10.Text = "";
 
             for (int i = 0; i < saldoConto.Length; i++)
             {
-                // Controlla se il saldo è negativo (in rosso)
+                
                 if (saldoConto[i] < 0)
                 {
-                    // Aggiunge il nome e va a capo (\n)
+                    
                     lbl_n10.Text += nomeCognome[i] + "\n";
                 }
             }

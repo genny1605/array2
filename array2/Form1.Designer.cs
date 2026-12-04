@@ -141,6 +141,7 @@
             // btn_n1
             // 
             this.btn_n1.Font = new System.Drawing.Font("Adobe Devanagari", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_n1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n1.Location = new System.Drawing.Point(211, 172);
             this.btn_n1.Name = "btn_n1";
             this.btn_n1.Size = new System.Drawing.Size(75, 34);
@@ -152,6 +153,7 @@
             // btn_n2
             // 
             this.btn_n2.Font = new System.Drawing.Font("Adobe Arabic", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_n2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n2.Location = new System.Drawing.Point(172, 289);
             this.btn_n2.Name = "btn_n2";
             this.btn_n2.Size = new System.Drawing.Size(75, 42);
@@ -198,6 +200,7 @@
             // 
             // btn_n3
             // 
+            this.btn_n3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n3.Location = new System.Drawing.Point(363, 172);
             this.btn_n3.Name = "btn_n3";
             this.btn_n3.Size = new System.Drawing.Size(117, 23);
@@ -217,6 +220,7 @@
             // 
             // btn_n4
             // 
+            this.btn_n4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n4.Location = new System.Drawing.Point(363, 219);
             this.btn_n4.Name = "btn_n4";
             this.btn_n4.Size = new System.Drawing.Size(97, 23);
@@ -236,6 +240,7 @@
             // 
             // btn_n5
             // 
+            this.btn_n5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n5.Location = new System.Drawing.Point(363, 279);
             this.btn_n5.Name = "btn_n5";
             this.btn_n5.Size = new System.Drawing.Size(97, 23);
@@ -255,6 +260,7 @@
             // 
             // btn_n6
             // 
+            this.btn_n6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.btn_n6.Location = new System.Drawing.Point(363, 328);
             this.btn_n6.Name = "btn_n6";
             this.btn_n6.Size = new System.Drawing.Size(105, 23);
@@ -274,11 +280,12 @@
             // 
             // btn_liste
             // 
-            this.btn_liste.Location = new System.Drawing.Point(592, 77);
+            this.btn_liste.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.btn_liste.Location = new System.Drawing.Point(572, 81);
             this.btn_liste.Name = "btn_liste";
-            this.btn_liste.Size = new System.Drawing.Size(75, 23);
+            this.btn_liste.Size = new System.Drawing.Size(104, 30);
             this.btn_liste.TabIndex = 39;
-            this.btn_liste.Text = "mostra liste";
+            this.btn_liste.Text = "MOSTRA LISTE";
             this.btn_liste.UseVisualStyleBackColor = true;
             this.btn_liste.Click += new System.EventHandler(this.btn_liste_Click);
             // 
