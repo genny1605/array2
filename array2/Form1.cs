@@ -26,9 +26,9 @@ namespace array2
             
             public ContoBancario(string nomeCognome, int numeroConto, int saldoConto)
             {
-                nomeCognome = nomeCognome;
-               numeroConto = numeroConto;
-                saldoConto = saldoConto;
+               this.nomeCognome = nomeCognome;
+               this.numeroConto = numeroConto;
+                this.saldoConto = saldoConto;
             }
         }
 
@@ -51,24 +51,25 @@ namespace array2
         private void btn_n2_Click(object sender, EventArgs e)
         {
 
-            int numeroCercato = int.Parse(txt_n2.Text);
-            bool trovato = false;
-            for (int i = 0; i < numeroConto.Length; i++)
-            {
-                if (numeroConto[i] == numeroCercato)
-                {
-                    lbl_n9.Text = saldoConto[i].ToString();
-                    lbl_n8.Text = nomeCognome[i];
+			int numeroCercato = int.Parse(txt_n2.Text);
+			bool trovato = false;
 
-                    trovato = true;
-                }
-            }
-            if (trovato == false)
-            {
-                lbl_n9.Text = " mumero di conto non esisste";
-                lbl_n8.Text = "";
-            }
-        }
+			for (int i = 0; i < clienti.Length; i++)
+			{
+				if (clienti[i].numeroConto == numeroCercato)
+				{
+					lbl_n9.Text = clienti[i].saldoConto.ToString();
+					lbl_n8.Text = clienti[i].nomeCognome;
+					trovato = true;
+				}
+			}
+
+			if (trovato == false)
+			{
+				lbl_n9.Text = "numero di conto non esiste";
+				lbl_n8.Text = "";
+			}
+		}
 
         private void btn_n1_Click(object sender, EventArgs e)
         {
@@ -81,9 +82,9 @@ namespace array2
             {
                 if (nomeCognome[i].Equals(numCercato, StringComparison.OrdinalIgnoreCase))
                 {
-                    lbl_n6.Text = "numero conto" + numeroConto[i];
+					lbl_n6.Text = "numero conto: " + clienti[i].numeroConto;
 
-                    lbl_n7.Text = "saldo" + saldoConto[i].ToString();
+					lbl_n7.Text = "saldo" + saldoConto[i].ToString();
                     trovato = true;
                 }
             }
@@ -180,10 +181,10 @@ namespace array2
         {
             for (int i = 0; i < 7; i++)
             {
-                listBox1.Items.Add(nomeCognome[i]);
-                listBox2.Items.Add(numeroConto[i]);
-                listBox3.Items.Add(saldoConto[i]);
-            }
+				listBox1.Items.Add(clienti[i].nomeCognome);
+				listBox2.Items.Add(clienti[i].numeroConto);
+				listBox3.Items.Add(clienti[i].saldoConto);
+			}
         }
     }
 }
